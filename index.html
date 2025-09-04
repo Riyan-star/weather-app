@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vanilla Weather Forecast</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Vanilla Weather Forecast</h1>
+            <form id="search-form">
+                <input type="text" id="search-input" placeholder="Enter city name" required />
+                <button type="submit">Search</button>
+            </form>
+        </header>
+
+        <main>
+            <section id="current-weather" class="weather-section">
+                <h2>Current Weather</h2>
+                <div id="weather-details">
+                    <!-- Weather details will be injected here -->
+                </div>
+            </section>
+
+            <section id="forecast" class="weather-section">
+                <h2>5-Day Forecast</h2>
+                <div id="forecast-details">
+                    <!-- Forecast details will be injected here -->
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Hosted on Netlify | <a href="https://github.com/Riyan-star/vanilla-weather-forecast" target="_blank" rel="noopener noreferrer">GitHub Repository</a></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
